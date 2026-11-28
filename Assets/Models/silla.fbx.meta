@@ -1,9 +1,14 @@
 fileFormatVersion: 2
 guid: 041afa34260f87e4aade54545b899598
 ModelImporter:
-  serializedVersion: 24501
+  serializedVersion: 24600
   internalIDToNameTable: []
-  externalObjects: {}
+  externalObjects:
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Wood_-_Oak_Lacquered
+    second: {fileID: 2100000, guid: d4f42309e79d2434dbd4ec37d7eb1423, type: 2}
   materials:
     materialImportMode: 2
     materialName: 0
@@ -39,6 +44,8 @@ ModelImporter:
     addColliders: 0
     useSRGBMaterialColor: 1
     sortHierarchyByName: 1
+    preBakeConvexCollisionMesh: 0
+    preBakeTriangleCollisionMesh: 0
     importPhysicalCameras: 1
     importVisibility: 1
     importBlendShapes: 1

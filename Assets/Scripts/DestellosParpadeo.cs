@@ -3,7 +3,7 @@ using UnityEngine;
 public class DestellosParpadeo : MonoBehaviour
 {
     public Light[] destellosBlancos; // Destello_1 a Destello_120
-    public float velocidad = 13f;     // MUY RÁPIDO
+    public float velocidad = 9f;     // MUY Rï¿½PIDO
 
     private float[] tiempos;
     private float[] intensidadesActuales;
@@ -28,13 +28,13 @@ public class DestellosParpadeo : MonoBehaviour
             Light luz = destellosBlancos[i];
             if (luz != null && luz.enabled)
             {
-                // Ruido Perlin para parpadeo caótico
+                // Ruido Perlin para parpadeo caï¿½tico
                 float ruido = Mathf.PerlinNoise(Time.time * velocidad + tiempos[i], 0);
 
                 // Intensidad: 0 o 15 (BRUSCO, sin intermedio)
                 float intensidad = 0f;
 
-                // BRUSCO: o está encendido o apagado (sin suavizado)
+                // BRUSCO: o estï¿½ encendido o apagado (sin suavizado)
                 if (ruido > 0.6f)
                 {
                     intensidad = Random.Range(8f, 18f); // Destello fuerte pero aleatorio

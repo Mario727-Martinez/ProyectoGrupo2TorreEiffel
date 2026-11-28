@@ -1,9 +1,14 @@
 fileFormatVersion: 2
 guid: 4b8715107f84afd4eb941dabf908031d
 SketchUpImporter:
-  serializedVersion: 24501
+  serializedVersion: 24600
   internalIDToNameTable: []
-  externalObjects: {}
+  externalObjects:
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: '[Wood_Bamboo_Medium]'
+    second: {fileID: 2100000, guid: f2b631dd9535b534ea8f1a87bc00dd22, type: 2}
   materials:
     materialImportMode: 2
     materialName: 2
@@ -39,6 +44,8 @@ SketchUpImporter:
     addColliders: 1
     useSRGBMaterialColor: 1
     sortHierarchyByName: 1
+    preBakeConvexCollisionMesh: 0
+    preBakeTriangleCollisionMesh: 0
     importPhysicalCameras: 1
     importVisibility: 1
     importBlendShapes: 1
@@ -114,8 +121,8 @@ SketchUpImporter:
   assetBundleVariant: 
   generateBackFace: 1
   mergeCoplanarFaces: 0
-  selectedNodes: 000000000100000002000000030000000400000005000000060000000700000008000000090000000a0000000b0000000c000000
+  selectedNodes: 000000000100000002000000030000000400000005000000060000000700000008000000090000000a0000000b0000000c000000i
   assetHash:
     serializedVersion: 2
-    Hash: 41102c4ceeaef4ae905e78251024857b
+    Hash: ca3b5e838326ec1105f186e85714c1dc
   fileUnit: 0
