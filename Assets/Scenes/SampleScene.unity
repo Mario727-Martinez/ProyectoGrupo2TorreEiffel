@@ -5105,7 +5105,7 @@ GameObject:
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
-  m_IsActive: 0
+  m_IsActive: 1
 --- !u!4 &147139198
 Transform:
   m_ObjectHideFlags: 0
@@ -19975,6 +19975,63 @@ BoxCollider:
   serializedVersion: 3
   m_Size: {x: 0.37118396, y: 3.9909205, z: 0.37118396}
   m_Center: {x: 0.18559198, y: 1.9954603, z: 0.18559198}
+--- !u!1 &506763478
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 506763480}
+  - component: {fileID: 506763479}
+  m_Layer: 0
+  m_Name: FaroGiratorio
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!114 &506763479
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 506763478}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: a8beaca3d3a81f944ae70eb3995d4a6d, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::FaroGiratorio
+  segundosPorVuelta: 8
+  cantidadHaces: 2
+  longitudHaz: 140
+  radioInicial: 0.15
+  radioFinal: 12
+  inclinacion: 8
+  colorHaz: {r: 1, g: 0.95, b: 0.8, a: 1}
+  brilloHaz: 0.35
+  materialHaz: {fileID: 2100000, guid: fe563cc6670a122468f02fbe9c27ca94, type: 2}
+  intensidadLuz: 15000
+  rangoLuz: 150
+  anguloLuz: 24
+  nivel: 1
+--- !u!4 &506763480
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 506763478}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 22.78053, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 0}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1 &507886085 stripped
 GameObject:
   m_CorrespondingSourceObject: {fileID: 919132149155446097, guid: 4b2152c10cc206a43846a7ee0a90b85f, type: 3}
@@ -86109,7 +86166,7 @@ GameObject:
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
-  m_IsActive: 0
+  m_IsActive: 1
 --- !u!4 &1939371546
 Transform:
   m_ObjectHideFlags: 0
@@ -92086,7 +92143,7 @@ GameObject:
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
-  m_IsActive: 0
+  m_IsActive: 1
 --- !u!4 &2035069830
 Transform:
   m_ObjectHideFlags: 0
@@ -94685,6 +94742,66 @@ BoxCollider:
   serializedVersion: 3
   m_Size: {x: 0.37118396, y: 4.5142426, z: 0.37118396}
   m_Center: {x: 0.18559103, y: 2.2571213, z: 0.18559103}
+--- !u!1 &2054869098
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 2054869100}
+  - component: {fileID: 2054869099}
+  m_Layer: 0
+  m_Name: RelojDelDia
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!114 &2054869099
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2054869098}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 97e115854a63991479be5f20219515e6, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::RelojDelDia
+  hora: 12
+  cicloAutomatico: 0
+  duracionDiaSegundos: 120
+  velocidadTransicion: 6
+  sol: {fileID: 1883880062}
+  luna: {fileID: 1358234293}
+  luces: {fileID: 1382451518}
+  faro: {fileID: 506763479}
+  inclinacionTrayectoria: 35
+  intensidadSol: 1.5
+  intensidadLuna: 1.5
+  colorSolHorizonte: {r: 1, g: 0.55, b: 0.25, a: 1}
+  colorSolAlto: {r: 1, g: 0.96, b: 0.9, a: 1}
+  nieblaDia: {r: 0.7, g: 0.7, b: 0.8, a: 1}
+  nieblaNoche: {r: 0.1, g: 0.1, b: 0.2, a: 1}
+  teclaPanel: 34
+--- !u!4 &2054869100
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2054869098}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 0}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1 &2058177206
 GameObject:
   m_ObjectHideFlags: 0
@@ -100164,3 +100281,5 @@ SceneRoots:
   - {fileID: 4897066}
   - {fileID: 7920929858987996422}
   - {fileID: 490714871}
+  - {fileID: 506763480}
+  - {fileID: 2054869100}

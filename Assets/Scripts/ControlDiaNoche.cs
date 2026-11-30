@@ -11,9 +11,17 @@ public class LucesTorre : MonoBehaviour
     public Light[] destellosBlancos;
 
     private bool esNoche = false;
+    private RelojDelDia reloj;
+
+    // Permite que el reloj del día (RelojDelDia) consulte si las luces están en modo noche.
+    public bool EsNoche
+    {
+        get { return esNoche; }
+    }
 
     void Start()
     {
+        reloj = FindFirstObjectByType<RelojDelDia>();
         ModoDia();
     }
 
@@ -21,7 +29,12 @@ public class LucesTorre : MonoBehaviour
     {
         if (Keyboard.current != null && Keyboard.current.nKey.wasPressedThisFrame)
         {
-            if (esNoche) ModoDia();
+            // Con reloj: la tecla N lleva la hora a mediodía o medianoche con transición suave.
+            if (reloj != null)
+            {
+                reloj.AlternarDiaNoche();
+            }
+            else if (esNoche) ModoDia();
             else ModoNoche();
         }
     }
